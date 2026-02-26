@@ -1,0 +1,21 @@
+issue_id,patient_id,variables_affected,description,resolution,abstractor
+DQ-001,HF-001,medications,Extra med (? HCTZ) reported by pt but not in med list,"Verified w/ PCP - was HCTZ 12.5mg, discontinued 2024. Not current.",RP
+DQ-002,HF-001,dietary_adherence,Pt admits non-adherence before readmission; not documented in structured fields,Added free-text note to outcomes,RP
+DQ-003,HF-003,medication_adherence,Daughter reports pt stopped all HF meds ~3 wks before admission,Documented in clinical notes; medications table still shows as Active,RP
+DQ-004,HF-003,cognitive_status,Possible cognitive decline noted but no formal assessment,MMSE/MoCA not performed; documented as suspected,AK
+DQ-005,HF-003,anticoagulation,"Permanent AFib, no AC, CHA2DS2-VASc 6 - patient refuses",Documented as medical non-adherence; not a study protocol deviation,AK
+DQ-006,HF-004,hf_phenotype,EF 42% at dx (HFmrEF) but borderline - could be HFpEF or HFrEF with recovery,Classified as HFmrEF per enrollment echo; will reclassify if EF changes,RP
+DQ-007,HF-004,etiology,Hypothyroid cardiomyopathy vs idiopathic - etiology uncertain,Listed as Thyroid/Idiopathic pending follow-up EF on levothyroxine,RP
+DQ-008,HF-006,substance_use,Pt denies cocaine despite + UDS x2,Documented as active cocaine use per lab; pt denial noted,AK
+DQ-009,HF-006,echo_quality,"Limited echo windows, apical thrombus vs artifact",Pending cardiac MRI confirmation; flagged in echo data,AK
+DQ-010,HF-008,all baseline data,No Kaiser records received despite ROI - entire history uncertain,All pre-UCLA data marked as unverified; repeat baseline workup ordered,RP
+DQ-011,HF-008,medications,Med doses uncertain for first 2 visits,Finally confirmed via Kaiser pharmacy call on visit 3,RP
+DQ-012,HF-008,echo_ef,EF 30% by visual estimate only (suboptimal images),Contrast echo/MRI recommended but not yet done,AK
+DQ-013,HF-008,uds,THC positive - pt acknowledges daily marijuana use,Documented; cardiac effects discussion pending,RP
+DQ-014,HF-010,substance_use,Active cocaine - pt initially denied then admitted,Both denials and admissions documented with timeline,AK
+DQ-015,HF-010,etiology,Cocaine-induced vs idiopathic NICM vs myocarditis,Cardiac MRI pending; genetics consult pending; classified as uncertain,AK
+DQ-016,HF-010,outcomes,Too early for 12-month outcomes (enrolled 11/2025),Interim data only; final outcomes TBD,RP
+DQ-017,Multiple,race_ethnicity,"Inconsistent terms: African American vs Black, Hispanic vs Latina, Caucasian vs White",Preserved as documented; standardization pending,RP/AK
+DQ-018,Multiple,nyha_class,Subjective assessment varies by provider and visit,Used enrollment assessment as primary; changes documented longitudinally,RP/AK
+DQ-019,HF-003,vital_status,Patient deceased 02/2026 (hospice at home per daughter phone call),Death date approximate; NDI query pending for confirmation,AK
+DQ-020,HF-008,insurance,Self-pay during transition; billing dispute for first visit,Claims data incomplete for ENC-660800,RP

@@ -1,0 +1,122 @@
+[
+  {
+    "patient_id": "HF-001",
+    "demographics": {
+      "age": 74,
+      "sex": "M"
+    },
+    "cardiac": {
+      "hf_type": "HFrEF",
+      "lvef": 25,
+      "echo_accession": "ECHO-4001"
+    }
+  },
+  {
+    "patient_id": "HF-002",
+    "demographics": {
+      "age": 68,
+      "sex": "F"
+    },
+    "cardiac": {
+      "hf_type": "HFpEF",
+      "lvef": 58,
+      "echo_accession": "ECHO-4002"
+    }
+  },
+  {
+    "patient_id": "HF-003",
+    "demographics": {
+      "age": 81,
+      "sex": "M"
+    },
+    "cardiac": {
+      "hf_type": "HFrEF",
+      "lvef": 20,
+      "echo_accession": "ECHO-4003"
+    }
+  },
+  {
+    "patient_id": "HF-004",
+    "demographics": {
+      "age": 59,
+      "sex": "F"
+    },
+    "cardiac": {
+      "hf_type": "HFmrEF",
+      "lvef": 42,
+      "echo_accession": "ECHO-4004"
+    }
+  },
+  {
+    "patient_id": "HF-005",
+    "demographics": {
+      "age": 77,
+      "sex": "M"
+    },
+    "cardiac": {
+      "hf_type": "HFpEF",
+      "lvef": 62,
+      "echo_accession": "ECHO-4005"
+    }
+  },
+  {
+    "patient_id": "HF-006",
+    "demographics": {
+      "age": 52,
+      "sex": "M"
+    },
+    "cardiac": {
+      "hf_type": "HFrEF",
+      "lvef": 18,
+      "echo_accession": "ECHO-4006"
+    }
+  },
+  {
+    "patient_id": "HF-007",
+    "demographics": {
+      "age": 85,
+      "sex": "F"
+    },
+    "cardiac": {
+      "hf_type": "HFpEF",
+      "lvef": 55,
+      "echo_accession": "ECHO-4007"
+    }
+  },
+  {
+    "patient_id": "HF-008",
+    "demographics": {
+      "age": 63,
+      "sex": "M"
+    },
+    "cardiac": {
+      "hf_type": "HFrEF",
+      "lvef": 30,
+      "echo_accession": "ECHO-4008"
+    }
+  },
+  {
+    "patient_id": "HF-009",
+    "demographics": {
+      "age": 71,
+      "sex": "F"
+    },
+    "cardiac": {
+      "hf_type": "HFpEF",
+      "lvef": 60,
+      "echo_accession": "ECHO-4009"
+    }
+  },
+  {
+    "patient_id": "HF-010",
+    "demographics": {
+      "age": 46,
+      "sex": "M"
+    },
+    "cardiac": {
+      "hf_type": "HFrEF",
+      "lvef": 15,
+      "echo_accession": "ECHO-4010"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+patient_id,encounter_id,encounter_date,encounter_type,department,provider,chief_complaint,icd10_primary
+HF-001,ENC-660100,2025-06-05,Office Visit,Heart Failure Clinic,Dr. A. Shah,"HF management, GDMT optimization",I50.22
+HF-001,ENC-660110,2025-08-10,Office Visit,Heart Failure Clinic,Dr. A. Shah,"F/u, ARNI titration",I50.22
+HF-001,ENC-660120,2025-10-15,ED Visit,Emergency Medicine,Dr. B. Torres,Acute decompensated HF,I50.21
+HF-001,ENC-660121,2025-10-15,Inpatient,Cardiology,Dr. A. Shah,"ADHF admission, diuresis",I50.21
+HF-002,ENC-660200,2025-06-20,Office Visit,Heart Failure Clinic,Dr. M. Goldstein,"HFpEF evaluation, DOE",I50.32
+HF-002,ENC-660210,2025-09-15,Office Visit,Heart Failure Clinic,Dr. M. Goldstein,"F/u, diuretic adjustment",I50.32
+HF-003,ENC-660300,2025-07-08,Inpatient,Cardiology,Dr. A. Shah,"ADHF, volume overload",I50.21
+HF-003,ENC-660310,2025-07-22,Office Visit,Heart Failure Clinic,Dr. A. Shah,Post-discharge f/u,I50.22
+HF-003,ENC-660320,2025-09-02,ED Visit,Emergency Medicine,Dr. K. Santos,"SOB, 30-day readmission",I50.21
+HF-004,ENC-660400,2025-08-01,ED Visit,Emergency Medicine,Dr. L. Kim,"New-onset HF, DOE x 3 wks",I50.9
+HF-004,ENC-660401,2025-08-01,Inpatient,General Medicine,Dr. T. Chen,New HF workup,I50.42
+HF-004,ENC-660410,2025-09-10,Office Visit,Heart Failure Clinic,Dr. A. Shah,"Post-discharge, GDMT initiation",I50.42
+HF-005,ENC-660500,2025-08-15,Office Visit,Heart Failure Clinic,Dr. M. Goldstein,"HFpEF, exercise intolerance",I50.32
+HF-006,ENC-660600,2025-09-01,Transfer,Cardiology ICU,Dr. A. Shah,"Cardiogenic shock, new dx",I50.21
+HF-006,ENC-660610,2025-10-01,Office Visit,Heart Failure Clinic,Dr. A. Shah,"Post-ICU, GDMT optimization",I50.22
+HF-007,ENC-660700,2025-09-18,Office Visit,Heart Failure Clinic,Dr. A. Shah,"HFpEF + severe AS, TAVR eval",I50.32
+HF-007,ENC-660710,2025-11-05,Procedure,Structural Heart,Dr. R. Makkar,TAVR (Edwards SAPIEN 3),I35.0
+HF-008,ENC-660800,2025-10-05,Office Visit,Heart Failure Clinic,Dr. A. Shah,Transfer of care from Kaiser,I50.22
+HF-009,ENC-660900,2025-11-01,Office Visit,Heart Failure Clinic,Dr. M. Goldstein,"HFpEF, worsening MR eval",I50.32
+HF-010,ENC-661000,2025-11-15,Transfer,Cardiology ICU,Dr. A. Shah,"Cardiogenic shock, new NICM",I50.21
+HF-010,ENC-661010,2025-12-10,Office Visit,Heart Failure Clinic,Dr. A. Shah,"Post-discharge, advanced HF eval",I50.22
+HF-010,ENC-661020,2026-01-15,Office Visit,Advanced HF / Transplant,Dr. A. Shah,LVAD/transplant evaluation,I50.22

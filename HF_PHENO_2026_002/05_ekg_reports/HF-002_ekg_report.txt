@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-002)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Normal sinus rhythm, rate 76. LVH by voltage criteria. Left atrial enlargement. Non-specific ST-T changes.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

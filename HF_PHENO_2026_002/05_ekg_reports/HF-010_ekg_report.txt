@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-010)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Sinus tachycardia, rate 125. Diffuse T-wave inversions. QTc 510ms. Low voltage extremity leads.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

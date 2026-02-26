@@ -1,0 +1,8 @@
+UCLA HEALTH - ECHOCARDIOGRAPHY LABORATORY
+Accession: ECHO-4001 | Date: 2025-06-10
+Patient: [REDACTED] (HF-001) | Indication: HFrEF evaluation
+
+LVEF: 25% | Classification: HFrEF
+
+[Full structured echo data in echocardiogram_data.csv]
+[DICOM images in 04_imaging_dicom/HF-001/]

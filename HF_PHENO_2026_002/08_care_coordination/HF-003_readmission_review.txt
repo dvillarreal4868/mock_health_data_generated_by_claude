@@ -1,0 +1,24 @@
+30-DAY READMISSION REVIEW - HF-003
+Date: 09/05/2025 | Reviewer: Quality Department (auto-flagged)
+
+ORIGINAL ADMISSION: 07/08/2025 - 07/18/2025 (10 days) for ADHF
+READMISSION: 09/02/2025 (56 days - outside 30-day CMS window but flagged per UCLA policy)
+
+ROOT CAUSE ANALYSIS:
+1. Medication non-adherence (patient stopped multiple medications due to cost + side effects)
+2. No home health ordered at discharge (oversight)
+3. PCP follow-up not scheduled at discharge
+4. Patient did not attend post-discharge HF clinic visit (07/22 - attended) but missed 08/19 f/u
+5. No remote monitoring in place (patient declined)
+
+CONTRIBUTING FACTORS:
+- Fixed income, lives alone with daughter visiting 2x/week
+- Cognitive decline noted during admission (? contribution to non-adherence)
+- Language barrier: denies but daughter reports he 'doesn't always understand the doctors'
+- Not anticoagulated for AFib against medical advice
+
+ACTIONS TAKEN:
+- Social work re-engaged for medication assistance
+- Home health ordered with daily weights and telemonitoring
+- Daughter designated as healthcare proxy
+- Palliative care following

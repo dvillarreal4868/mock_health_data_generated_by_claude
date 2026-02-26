@@ -1,0 +1,26 @@
+variable_name,label,type,values_or_range,source_table,required,notes
+patient_id,Study Patient ID,string,HF-001 to HF-010,demographics,Y,De-identified study ID
+age,Age at enrollment,integer,18-100,demographics,Y,
+sex,Biological sex,categorical,"M, F",demographics,Y,
+race_ethnicity,Race/Ethnicity,string,Free text,demographics,Y,Inconsistent across sources
+bmi,BMI,float,15-60,vitals,Y,
+hf_phenotype,HF classification,categorical,"HFrEF, HFmrEF, HFpEF",clinical,Y,"Per 2022 AHA/ACC/HFSA guidelines: EF<=40 HFrEF, 41-49 HFmrEF, >=50 HFpEF"
+lvef_baseline,Baseline LVEF (%),integer,5-75,echo,Y,From enrollment echo
+lvef_method,LVEF measurement method,categorical,"Biplane Simpson, Visual, 3D, Contrast",echo,Y,Method affects accuracy
+etiology,HF etiology,string,"Ischemic, NICM, Hypertensive, Valvular, etc.",clinical,Y,May have multiple contributing factors
+nyha_class,NYHA functional class,categorical,"I, II, III, IV",clinical,Y,Subjective - varies by provider assessment
+nt_probnp,NT-proBNP (pg/mL),float,0-50000,labs,Y,Enrollment value
+egfr,eGFR (mL/min/1.73m2),float,5-120,labs,Y,CKD-EPI formula
+hemoglobin,Hemoglobin (g/dL),float,5-18,labs,Y,
+hba1c,HbA1c (%),float,4-15,labs,Conditional,If diabetic
+afib,Atrial fibrillation,categorical,"Yes (parox/persist/perm), No",clinical,Y,Affects BNP interpretation
+icd_crt,ICD/CRT device,categorical,"None, ICD, CRT-D, CRT-P",devices,Y,
+acei_arb_arni,ACEi/ARB/ARNI use,string,Drug name + dose,medications,Y,GDMT cornerstone
+beta_blocker,Beta-blocker use,string,Drug name + dose,medications,Y,GDMT cornerstone
+mra,MRA use,string,Drug name + dose,medications,Y,GDMT cornerstone
+sglt2i,SGLT2i use,string,Drug name + dose,medications,Y,GDMT cornerstone
+diuretic,Loop diuretic,string,Drug name + dose,medications,Y,
+primary_outcome,Composite outcome met,categorical,"Yes, No",outcomes,Y,"HF hosp, LVAD, transplant, or death"
+days_to_event,Days from enrollment to first event,integer,0-365,outcomes,Conditional,
+hf_hospitalizations_12mo,HF hospitalizations,integer,0-20,outcomes,Y,
+vital_status_12mo,Vital status at 12 months,categorical,"Alive, Deceased, Unknown",outcomes,Y,

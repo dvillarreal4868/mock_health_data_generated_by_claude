@@ -1,0 +1,8 @@
+UCLA HEALTH - ECHOCARDIOGRAPHY LABORATORY
+Accession: ECHO-4007 | Date: 2025-09-22
+Patient: [REDACTED] (HF-007) | Indication: HFpEF evaluation
+
+LVEF: 55% | Classification: HFpEF
+
+[Full structured echo data in echocardiogram_data.csv]
+[DICOM images in 04_imaging_dicom/HF-007/]

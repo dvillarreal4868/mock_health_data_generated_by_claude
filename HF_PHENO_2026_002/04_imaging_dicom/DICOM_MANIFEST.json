@@ -1,0 +1,142 @@
+[
+  {
+    "patient_id": "HF-001",
+    "accession": "ECHO-4001",
+    "study_date": "20250610",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-002",
+    "accession": "ECHO-4002",
+    "study_date": "20250625",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-003",
+    "accession": "ECHO-4003",
+    "study_date": "20250712",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-004",
+    "accession": "ECHO-4004",
+    "study_date": "20250805",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-005",
+    "accession": "ECHO-4005",
+    "study_date": "20250820",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-006",
+    "accession": "ECHO-4006",
+    "study_date": "20250905",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-007",
+    "accession": "ECHO-4007",
+    "study_date": "20250922",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-008",
+    "accession": "ECHO-4008",
+    "study_date": "20251010",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-009",
+    "accession": "ECHO-4009",
+    "study_date": "20251105",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  },
+  {
+    "patient_id": "HF-010",
+    "accession": "ECHO-4010",
+    "study_date": "20251120",
+    "modality": "US (Echocardiography)",
+    "series": [
+      "2D_Parasternal",
+      "2D_Apical",
+      "Doppler_Mitral"
+    ],
+    "frames_per_series_synthetic": "3-4",
+    "frames_per_series_real": "50-200 (cine loops)",
+    "note": "Real echo DICOM includes cine loops (multi-frame), Doppler spectra, and 3D volumes."
+  }
+]

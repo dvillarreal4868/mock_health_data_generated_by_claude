@@ -1,0 +1,41 @@
+CARDIOLOGY ADMISSION NOTE
+Date: 07/08/2025 19:00 | Author: A. Shah, MD | Encounter: ENC-660300
+
+81M w/ known severe HFrEF (EF 20%), ischemic CM s/p LAD PCI (2015), prior MI, CKD3b (eGFR 38), permanent AFib, severe functional MR, COPD, admitted with acute decompensated HF.
+
+PRESENTATION: Brought by daughter who reports progressive DOE, weight gain ~18 lbs in 3 weeks, abd distention, decreased PO intake. Pt appears confused and is a poor historian. Daughter says he 'stopped taking some pills because they made him dizzy.'
+
+VS: BP 88/52 HR 110 RR 28 SpO2 86% RA T 99.4 Wt 85.2 kg (dry weight ~77 kg)
+
+EXAM: JVP to angle of jaw. Biventricular gallop (S3 + S4). Diffuse crackles bilat. Tense ascites. Anasarca.
+
+LABS: NT-proBNP 18,500. BNP 4,200. Na 128. Cr 1.9. Lactate 3.2. INR 1.1 (NOT on AC despite AFib - daughter says 'he refused it').
+
+PROBLEMS:
+1. ADHF, cardiogenic shock spectrum (warm-wet transitioning to cold-wet)
+   - IV Furosemide 80mg bolus then 10mg/hr gtt
+   - Foley for strict I/O
+   - Dobutamine 2.5 mcg/kg/min if no response to diuresis (MAP concerning)
+   - PA catheter considered but deferred (goals of care discussion needed first)
+
+2. Medication non-adherence - CRITICAL ISSUE
+   - Daughter confirms he stopped carvedilol ('made him dizzy'), ARNI ('too expensive'),
+     and furosemide ('makes him go to the bathroom too much')
+   - Only taking aspirin and atorvastatin
+   - THIS MEANS PT HAS BEEN OFF ALL HF MEDS FOR APPROXIMATELY 3 WEEKS
+   - *** Social work consult for medication assistance programs ***
+
+3. Not anticoagulated despite permanent AFib - CHA2DS2-VASc = 6
+   - Started heparin drip (acute setting)
+   - Discuss long-term anticoagulation with pt/family
+
+4. GOALS OF CARE
+   - Age 81, advanced HFrEF EF 20%, CKD3b, multiple readmissions
+   - Not a transplant/LVAD candidate
+   - Palliative care consult in AM
+   - Will discuss CODE STATUS with daughter (currently Full Code)
+
+E-signed: A. Shah, MD  07/08/2025 20:30
+
+ADDENDUM 07/09/2025 08:15:
+Overnight diuresis 3.1L net negative. Wt 82.5 kg. Off dobutamine. Clearing up - answering questions appropriately this AM. Will have GOC conversation today.

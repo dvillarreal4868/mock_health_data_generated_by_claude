@@ -1,0 +1,5 @@
+patient_id,device_type,manufacturer,model,implant_date,indication,last_interrogation,pacing_pct,icd_shocks_12mo,crt_response,battery_status,notes
+HF-001,CRT-D,Medtronic,Cobalt XT,2024-08-15,"HFrEF EF 25%, LBBB",2025-09-20,98,0,Non-responder (EF unchanged),6.2 yrs remaining,QRS narrowed 160->128ms but no EF improvement
+HF-003,ICD,Boston Scientific,Dynagen,2022-04-10,"Primary prevention, EF 20%",2025-08-01,12,2,N/A (no CRT),4.1 yrs,2 appropriate shocks for VT in last 12 months; amiodarone added
+HF-006,None,,,,,,,,,,ICD/CRT evaluation pending - need 3mo on GDMT first
+HF-010,None,,,,,,,,,,LVAD evaluation in progress; ICD deferred pending transplant decision

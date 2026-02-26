@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-008)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Normal sinus rhythm, rate 76. Q waves II, III, aVF, V5-V6 (inferior + inferolateral MI). ST changes non-acute.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-007)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Atrial fibrillation, rate 82. LVH. Strain pattern (asymmetric ST depression/T inversion lateral leads). Consistent with severe AS.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

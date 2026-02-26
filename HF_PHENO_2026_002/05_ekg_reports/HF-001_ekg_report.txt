@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-001)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Atrial fibrillation, ventricular rate 78. Low voltage. Q waves inferior leads (old MI). LBBB (QRS 160ms). Biventricular pacing spikes present.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

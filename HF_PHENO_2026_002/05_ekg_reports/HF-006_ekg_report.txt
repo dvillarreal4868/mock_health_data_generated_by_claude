@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-006)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Sinus tachycardia, rate 120. Diffuse ST depression. No STEMI criteria. Prolonged QTc 480ms.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

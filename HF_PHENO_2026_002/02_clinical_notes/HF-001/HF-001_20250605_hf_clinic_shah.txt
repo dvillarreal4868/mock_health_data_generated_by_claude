@@ -1,0 +1,72 @@
+HEART FAILURE CLINIC - NEW PATIENT EVALUATION
+Date: 06/05/2025 09:30 | Author: Anita Shah, MD (Heart Failure / Transplant) | Encounter: ENC-660100
+
+REASON FOR VISIT: 74M w/ newly diagnosed HFrEF, referred for GDMT optimization.
+
+HPI:
+Mr. [REDACTED] is a 74 yo male with PMHx HTN, T2DM, CAD s/p CABG (2019), persistent AFib on apixaban, OSA on CPAP, who was found to have new HFrEF (EF 25%) on echocardiogram ordered by his cardiologist after presenting with increasing DOE and lower extremity edema over the past 3 months. Prev echo (2023) showed EF 45%. He reports worsening exertional dyspnea - now SOB walking from his car to the office (~200 ft). Orthopnea - sleeps on 3 pillows. PND 1-2x/week. 10 lb weight gain over 2 months. Bilateral leg swelling 'worse by evening.' Has been on furosemide 40mg daily but not checking daily weights.
+
+Denies syncope, presyncope, chest pain, palpitations (on rate-controlled AFib).
+
+Dietary hx: Admits to 'probably too much salt' - eats out frequently, canned soups, deli meats. No formal dietary counseling yet.
+
+PRIOR CARDIAC WORKUP:
+- CABG 2019 (LIMA->LAD, SVG->OM1, SVG->PDA) at Cedars
+- Cath 2024: patent grafts, no new lesions
+- Echo 06/2025: EF 25%, diffuse hypokinesis, mod functional MR, RVSP 52
+- Device: CRT-D placed 08/2024 for LBBB + EF 25% (Medtronic Cobalt XT)
+  - Last interrogation 05/2025: pacing 98%, no therapies delivered
+
+CURRENT MEDICATIONS:
+[Copied from PCP med list in Epic - LAST RECONCILED 04/2025]
+1. Carvedilol 25mg BID
+2. Furosemide 40mg daily
+3. Apixaban 5mg BID
+4. Lisinopril 10mg daily
+5. Metformin 1000mg BID
+6. Atorvastatin 40mg daily
+7. Omeprazole 20mg daily
+8. Aspirin 81mg daily
+
+*** MEDICATION RECONCILIATION NOTE: Pt also reports taking 'a water pill' he got from his PCP that isn't in the above list - ? HCTZ. Will need to verify. Also taking OTC CoQ10 and fish oil. ***
+
+PHYSICAL EXAM:
+VS: BP 110/68  HR 78 (irregularly irregular)  RR 16  SpO2 96% RA  Wt 95.5 kg
+Gen: Pleasant elderly male, NAD at rest, becomes SOB with undressing
+Neck: JVP elevated ~12 cm H2O. No carotid bruits.
+CV: Irregularly irregular, S3 gallop present, II/VI holosystolic murmur at apex radiating to axilla (MR), no rub
+Lungs: Bibasilar crackles 1/3 up bilaterally. No wheezes.
+Abd: Soft, NT. Liver edge palpable 3cm below RCM (hepatomegaly). No ascites.
+Ext: 2+ bilateral pitting edema to mid-calf. Warm extremities.
+Skin: Well-healed median sternotomy scar.
+
+ASSESSMENT AND PLAN:
+74M with HFrEF (EF 25%), ischemic cardiomyopathy s/p CABG, CRT-D in place (non-responder so far), presenting with NYHA class III symptoms and evidence of volume overload.
+
+1. GDMT OPTIMIZATION (current status: severely undertreated)
+   a. SWITCH lisinopril -> Sacubitril/Valsartan (Entresto) 24/26mg BID
+      - Start low given BP 110 systolic; must be off ACEi 36 hrs before starting
+      - Goal: uptitrate to 97/103mg BID over 6-8 weeks
+   b. Carvedilol 25mg BID - already at target. Continue.
+   c. ADD Spironolactone 25mg daily (K+ 4.8, Cr 1.4, eGFR 52 - will monitor closely)
+   d. ADD Dapagliflozin 10mg daily (HFrEF indication + T2DM)
+   e. ASA: DISCONTINUE - no indication post-CABG >12 months and on anticoagulation (bleeding risk)
+
+2. VOLUME STATUS / DIURETICS
+   - Currently volume overloaded (JVP elevated, S3, crackles, edema, hepatomegaly)
+   - Increase Furosemide to 40mg BID (from QD)
+   - STRICT daily weights - call if >2 lb gain in 24 hrs or >5 lbs in 1 week
+   - 2L fluid restriction, <2g sodium diet
+   - Provided HF self-care booklet
+
+3. CRT-D: Non-responder at 10 months. Will recheck echo in 3 months.
+
+4. RISK FACTORS
+   - DM: A1c 7.8 - dapagliflozin will help. Continue metformin.
+   - Diet: Referred to cardiac dietitian (Amy Lau, RD)
+   - OSA: Confirm CPAP compliance (will request download)
+   - Na 132 - mild hyponatremia from HF. Fluid restrict.
+
+5. RTC 8 weeks for Entresto uptitration and labs (BMP, BNP, CBC)
+
+Electronically signed: Anita Shah, MD  06/05/2025 11:15

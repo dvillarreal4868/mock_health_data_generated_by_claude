@@ -1,0 +1,11 @@
+patient_id,hypertension,diabetes_type,hba1c_latest,ckd_stage,egfr,afib_type,cad,prior_mi,prior_cabg,prior_pci,valvular_disease,copd,osa,obesity,depression,hx_substance_use
+HF-001,Yes,Type 2,7.8,3a,52,Persistent,Yes - 3VD,Yes (2018),Yes (2019),No,Moderate MR (functional),No,Yes (on CPAP),Yes (BMI 31.2),No,Former smoker 30 pk-yrs
+HF-002,Yes,Type 2,8.4,2,68,Paroxysmal,No,No,No,No,Moderate AS,No,Suspected (not tested),Yes (BMI 34.8),Yes,No
+HF-003,Yes,No,,3b,38,Permanent,Yes - LAD,Yes (2015),No,"Yes (LAD, 2015)",Severe MR (functional),Yes,No,No,Yes,Former smoker 45 pk-yrs
+HF-004,Yes,No,,1,92,No,No,No,No,No,Mild MR,No,No,Yes (BMI 28.0),Yes,Social EtOH only
+HF-005,Yes,Type 2,7.1,3a,48,Paroxysmal,Yes - RCA,No,No,"Yes (RCA, 2021)","Mild-Mod AS, Mild MR",Yes,Yes (on CPAP),No,No,Never smoked
+HF-006,Yes,Type 2,9.2,2,72,No,Yes - proximal LAD,Yes (2025-08),No,"Yes (LAD, 2025-08)",Mild MR (functional),No,No,Yes (BMI 29.4),No,Active cocaine use (denies but tox +)
+HF-007,Yes,No,,3a,55,Permanent,No,No,No,No,Severe AS (pending TAVR eval),No,No,No,No,Never smoked
+HF-008,Yes,Type 2,8.9,2,65,No,Yes - 2VD,Yes (2023),No,"Yes (LAD+RCA, 2023)",Mild MR,No,Yes (untreated),Yes (BMI 30.1),No,"Former smoker 20 pk-yrs, current marijuana"
+HF-009,No,No,,1,88,Paroxysmal,No,No,No,No,Moderate-severe MR,No,No,No,Yes,Never smoked
+HF-010,Yes,No,,2,78,No,No,No,No,No,Mild MR (functional),No,No,No,Yes,Active cocaine + EtOH (in remission per pt)

@@ -1,0 +1,7 @@
+HEART FAILURE CLINIC NOTE
+Date: 2025-06-20 | Author: M. Goldstein, MD
+
+Brief: 68F, HFpEF EF 58%. DOE, HTN poorly controlled, T2DM A1c 8.4. Moderate AS. Started empagliflozin. Aggressive BP control. AS monitoring q6mo echo.
+[Full note content abbreviated for synthetic dataset]
+
+See structured exports for complete data.

@@ -1,0 +1,37 @@
+ED NOTE - NEW HEART FAILURE DIAGNOSIS
+Date: 08/01/2025 16:30 | Author: L. Kim, MD | Encounter: ENC-660400
+
+CC: Shortness of breath x 3 weeks
+
+HPI: 59F, previously healthy except for depression and obesity, presents with progressive DOE x 3 wks. No prior cardiac history. No prior hospitalizations. Notes SOB started 'around my period' and has progressively worsened. Now SOB with walking across the room. Bilateral leg swelling x 1 week. Dry cough x 2 weeks. No CP, no palpitations.
+
+PMH: Depression (sertraline), Obesity. G3P2 (last pregnancy 2001).
+
+SH: Non-smoker. Social EtOH (wine 2-3x/wk). Home health aide by profession. No illicit drugs. Lives with husband and teenage son in Van Nuys.
+
+EXAM:
+VS: BP 108/70 HR 92 RR 20 SpO2 94% RA Wt 76.5 kg
+CV: Regular, S3 present, no murmurs
+Lungs: Bibasilar crackles
+Ext: 2+ bilateral edema to knees
+
+WORKUP:
+- NT-proBNP: 2,200 (highly elevated)
+- ECG: Sinus tach, low voltage, nonspecific ST changes
+- CXR: Cardiomegaly, pulmonary edema, bilateral effusions
+- Echo (bedside by ED ultrasound): EF ~40-45%, diffuse mild hypokinesis
+
+** NOTABLE: TSH ordered as part of workup: 12.8 (very elevated). Free T4: 0.6 (low). **
+
+DDx for new cardiomyopathy in 59F:
+1. Hypothyroid cardiomyopathy (TSH 12.8 - potentially reversible!)
+2. Undiagnosed hypertensive heart disease
+3. Idiopathic dilated cardiomyopathy
+4. Late peripartum cardiomyopathy (last pregnancy 2001 - 24 yrs ago, very unlikely)
+5. Stress/takotsubo (no clear emotional trigger)
+
+** DR. KIM NOTE: I am excited about the thyroid finding - this could be a REVERSIBLE cause of cardiomyopathy. Notified admitting team. Levothyroxine started 88mcg. **
+
+DISPOSITION: Admit Gen Med with Cardiology consult.
+
+E-signed: L. Kim, MD  08/01/2025 18:45

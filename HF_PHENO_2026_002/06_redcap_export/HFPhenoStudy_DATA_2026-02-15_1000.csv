@@ -1,0 +1,11 @@
+record_id,redcap_event_name,patient_id,age,sex,hf_phenotype,lvef_baseline,etiology,nyha_class,nt_probnp_enrollment,acei_arb_arni,beta_blocker,mra,sglt2i,primary_outcome,days_to_event,hf_hospitalizations_12mo,vital_status_12mo,demographics_complete,clinical_complete,outcomes_complete
+1,enrollment_arm_1,HF-001,74,M,HFrEF,25,Ischemic,III,4850,Entresto 97/103,Carvedilol 25mg BID,Spironolactone 25mg,Dapagliflozin 10mg,Yes,132,1,Alive,2,2,2
+2,enrollment_arm_1,HF-002,68,F,HFpEF,58,Hypertensive/Metabolic,II,890,None (HFpEF),None,None,Empagliflozin 10mg,No,,0,Alive,2,2,2
+3,enrollment_arm_1,HF-003,81,M,HFrEF,20,Ischemic,IV,18500,Entresto 24/26 (low),Metoprolol 12.5mg (sub),Eplerenone 25mg,Dapagliflozin 10mg,Yes,56,3,Deceased,2,2,2
+4,enrollment_arm_1,HF-004,59,F,HFmrEF,42,Thyroid/Idiopathic,II-III,2200,Lisinopril 5mg (uptitrating),Metoprolol 25mg,None (pending),None (pending),No,,0,Alive,2,1,1
+5,enrollment_arm_1,HF-005,77,M,HFpEF,62,Hypertensive/Ischemic,II,1450,None,None,None,None,No,,0,Alive,2,2,2
+6,enrollment_arm_1,HF-006,52,M,HFrEF,18,Cocaine-induced vs NICM,III-IV,28000,Entresto 24/26,Carvedilol 3.125mg,Spironolactone 12.5mg,Dapagliflozin 10mg,Yes,0,1,Alive,2,2,1
+7,enrollment_arm_1,HF-007,85,F,HFpEF,55,Valvular (AS) + Hypertensive,III,3200,None,None,None,None,No,,0,Alive,2,2,2
+8,enrollment_arm_1,HF-008,63,M,HFrEF,30,Ischemic,II,5600,Lisinopril 10mg,Carvedilol 12.5mg BID,None,None,No,,0,Alive,2,1,0
+9,enrollment_arm_1,HF-009,71,F,HFpEF,60,Primary MR (MVP),II,1100,None,None,None,Empagliflozin 10mg,No,,0,Alive,2,2,2
+10,enrollment_arm_1,HF-010,46,M,HFrEF,15,Cocaine-induced vs NICM,IV,35000,Entresto 24/26,Carvedilol 3.125mg,Spironolactone 25mg,Dapagliflozin 10mg,Yes,0,1,Alive,2,2,1

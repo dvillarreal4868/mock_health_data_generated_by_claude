@@ -1,0 +1,47 @@
+EMERGENCY DEPARTMENT NOTE
+Date: 10/15/2025 03:45 | Author: B. Torres, MD | Encounter: ENC-660120
+
+CC: Worsening shortness of breath
+
+HPI: 74M with known HFrEF EF 25% (?lower now), CRT-D, presents to ED at 3 AM with acutely worsening SOB x 2 days. Wife called 911 when pt could not lie flat and was 'gasping.' Pt reports weight has been going up - 'my scale said 225 lbs today, I was 210 last week.' Has been non-adherent with low-sodium diet over past 2 weeks ('we were traveling and eating out'). Also missed his last cardiology appointment (09/2025). Has been taking his meds 'most of the time' but may have missed some Entresto doses while traveling.
+
+Paramedics found pt sitting upright, SpO2 84% RA, treated with CPAP en route.
+
+PMH: [auto-imported from problem list]
+- HFrEF EF 25%
+- CAD s/p CABG
+- AFib on anticoagulation
+- CRT-D (Medtronic)
+- T2DM
+- CKD3
+- OSA
+
+PHYSICAL EXAM:
+VS: BP 90/58 HR 98 (afib) RR 24 SpO2 88% on 4L NC (improved from 84% on arrival)
+Gen: Moderate respiratory distress, diaphoretic, speaks in 3-4 word sentences
+JVP: Cannot be assessed (body habitus + positioning)
+CV: Irregular, tachycardic, S3 present, holosystolic murmur
+Lungs: DIFFUSE bilateral crackles to apices. No wheezes.
+Abd: Distended, + hepatojugular reflux
+Ext: 3+ bilateral pitting edema to thighs. Cool extremities.
+
+LABS: NT-proBNP 12,400 (up from 4,850 in June), Cr 1.8 (up from 1.4), Na 129, K 5.2
+Trop I 0.04 (borderline). Lactate 2.8. BNP not ordered (NT-proBNP sufficient).
+
+CXR: Bilateral pleural effusions, vascular congestion, cardiomegaly. No PNA.
+
+CRT-D interrogated by EP on-call: No arrhythmias detected. Pacing appropriately.
+
+ED COURSE:
+- BiPAP applied -> improved to SpO2 94%
+- Furosemide 80mg IV x1 (double his home dose)
+- UOP: 1200 mL in first 2 hours
+- Repeat VS after 3 hrs: BP 94/60 HR 86 SpO2 93% on 2L NC
+
+DISPOSITION: Admit to Cardiology (Dr. Shah's service). Telemetry bed.
+
+Dx: 1. Acute decompensated heart failure (I50.21)
+    2. Acute on chronic kidney injury
+    3. Hyperkalemia - mild, likely prerenal
+
+E-signed: B. Torres, MD  10/15/2025 05:10

@@ -1,0 +1,44 @@
+{
+  "study_id": "HF-PHENO-2026-002",
+  "title": "Retrospective Cohort Study: Heart Failure Phenotypes and 12-Month Outcomes",
+  "pi": "[Your Name], MD/PhD",
+  "institution": "UCLA Health - Ahmanson/UCLA Adult Cardiomyopathy Center",
+  "irb_protocol": "UCLA-IRB-25-002891",
+  "irb_approval_date": "2025-05-15",
+  "study_period": {
+    "start": "2025-06-01",
+    "end": "2026-05-31"
+  },
+  "design": "Single-center retrospective cohort study with 12-month follow-up",
+  "sample_size": 10,
+  "data_sources": [
+    "Epic CareConnect EHR",
+    "UCLA PACS (Echo)",
+    "UCLA Cardiology Lab",
+    "Outside records",
+    "National Death Index query pending"
+  ],
+  "primary_outcome": "Composite of HF hospitalization, LVAD implantation, heart transplant, or all-cause death at 12 months",
+  "secondary_outcomes": [
+    "Change in LVEF at 6 and 12 months",
+    "Change in NT-proBNP",
+    "30-day readmission rate",
+    "NYHA class change",
+    "Kansas City Cardiomyopathy Questionnaire (KCCQ) score"
+  ],
+  "inclusion_criteria": [
+    "Age >= 18",
+    "Clinical diagnosis of heart failure (HFrEF, HFmrEF, or HFpEF)",
+    "At least one echocardiogram at UCLA during study period",
+    "NT-proBNP > 300 pg/mL or BNP > 100 pg/mL within 90 days of enrollment"
+  ],
+  "exclusion_criteria": [
+    "Prior heart transplant",
+    "Active LVAD at enrollment",
+    "Congenital heart disease as primary etiology",
+    "Life expectancy < 6 months from non-cardiac cause"
+  ],
+  "hipaa": "Limited dataset with DUA - dates retained, geographic data removed",
+  "export_date": "2026-02-15T10:00:00Z",
+  "export_tool": "Epic Clarity/Caboodle SQL + manual chart abstraction + Cardiology Research Database"
+}

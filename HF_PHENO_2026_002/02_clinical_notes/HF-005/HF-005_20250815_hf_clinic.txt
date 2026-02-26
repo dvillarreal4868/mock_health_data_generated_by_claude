@@ -1,0 +1,7 @@
+HEART FAILURE CLINIC NOTE
+Date: 2025-08-15 | Author: A. Shah, MD
+
+Brief: 77M, HFpEF EF 62%, exercise intolerance. CKD3a, paroxysmal AFib, mild-mod AS. Diastolic dysfunction. Diet + diuretic optimization.
+[Full note content abbreviated for synthetic dataset]
+
+See structured exports for complete data.

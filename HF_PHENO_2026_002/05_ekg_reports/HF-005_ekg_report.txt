@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-005)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Atrial fibrillation (paroxysmal - captured on this EKG), rate 88. LVH. ST depression V4-V6.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

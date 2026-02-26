@@ -1,0 +1,12 @@
+UCLA HEALTH - ECHOCARDIOGRAPHY LABORATORY
+Accession: ECHO-4001B | Date: 10/16/2025
+Patient: [REDACTED] (HF-001) | Indication: ADHF, reassess LV function
+
+LVEF: 22% (Biplane Simpson) - DECREASED from 25% (06/2025)
+LV severely dilated (EDD 7.0 cm). New septal akinesis.
+MR worsened from moderate to moderate-severe.
+RV dysfunction worsened (TAPSE 12mm, down from 16mm).
+Small pericardial effusion (new).
+
+CONCLUSION: Interval worsening of biventricular function and MR severity.
+Discuss advanced HF therapies.

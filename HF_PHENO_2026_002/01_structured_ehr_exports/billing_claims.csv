@@ -1,0 +1,10 @@
+patient_id,claim_id,encounter_id,service_date,cpt_code,cpt_description,icd10,payer,billed,allowed,paid,pt_responsibility,status
+HF-001,CLM-90001,ENC-660100,2025-06-05,99215,"Office visit, est, high",I50.22,Medicare,350,245,196,49,Paid
+HF-001,CLM-90002,ENC-660121,2025-10-15,99223,"Initial hospital care, high",I50.21,Medicare,580,435,391.5,43.5,Paid
+HF-002,CLM-90010,ENC-660200,2025-06-20,99214,"Office visit, est, moderate",I50.32,Anthem PPO,250,200,170,30,Paid
+HF-003,CLM-90020,ENC-660300,2025-07-08,99223,"Initial hospital care, high",I50.21,Medicare,580,435,391.5,43.5,Paid
+HF-003,CLM-90021,ENC-660320,2025-09-02,99285,"ED visit, high severity",I50.21,Medicare,1850,1388,1249,139,Paid - 30-day readmission flag
+HF-006,CLM-90050,ENC-660600,2025-09-01,99291,"Critical care, first hour",I50.21,Medi-Cal,950,475,475,0,Paid
+HF-007,CLM-90060,ENC-660710,2025-11-05,33361,"TAVR, transarterial",I35.0,Medicare + Medigap,85000,63750,60563,3188,Paid
+HF-008,CLM-90070,ENC-660800,2025-10-05,99215,"Office visit, high (complex transfer)",I50.22,Self-pay (transition),350,,,350,"Unpaid - pt disputes; was Kaiser member, now uninsured gap"
+HF-010,CLM-90090,ENC-661000,2025-11-15,99291,"Critical care, first hour",I50.21,Medi-Cal,950,475,475,0,Paid

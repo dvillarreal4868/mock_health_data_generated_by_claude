@@ -1,0 +1,64 @@
+{
+  "study_id": "HF-PHENO-2026-002",
+  "abstractors": [
+    {
+      "initials": "RP",
+      "name": "Rachel Park, BS",
+      "role": "Clinical Research Coordinator",
+      "patients_abstracted": [
+        "HF-001",
+        "HF-002",
+        "HF-004",
+        "HF-005",
+        "HF-008",
+        "HF-009"
+      ]
+    },
+    {
+      "initials": "AK",
+      "name": "Amit Kumar, MD",
+      "role": "Cardiology Fellow / Co-Investigator",
+      "patients_abstracted": [
+        "HF-003",
+        "HF-006",
+        "HF-007",
+        "HF-010"
+      ]
+    }
+  ],
+  "dual_abstraction": {
+    "performed": true,
+    "overlap_patients": [
+      "HF-001",
+      "HF-006"
+    ],
+    "inter_rater_agreement_kappa": 0.91,
+    "discrepancies_resolved_by": "A. Shah, MD (PI)"
+  },
+  "abstraction_period": "2026-01-15 to 2026-02-15",
+  "total_charts_screened": 18,
+  "excluded": 8,
+  "excluded_reasons": [
+    {
+      "n": 3,
+      "reason": "BNP/NT-proBNP below threshold"
+    },
+    {
+      "n": 2,
+      "reason": "Prior heart transplant"
+    },
+    {
+      "n": 1,
+      "reason": "Active LVAD at enrollment"
+    },
+    {
+      "n": 1,
+      "reason": "Congenital heart disease"
+    },
+    {
+      "n": 1,
+      "reason": "Metastatic cancer with <6 mo prognosis"
+    }
+  ],
+  "data_quality_issues_logged": 20
+}

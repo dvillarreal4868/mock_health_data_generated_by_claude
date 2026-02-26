@@ -1,0 +1,11 @@
+patient_id,age,sex,race_ethnicity,bmi,insurance,pcp,primary_language,enrollment_date,referring_cardiologist
+HF-001,74,M,White,31.2,Medicare,Dr. P. Nguyen,English,2025-06-05,Dr. A. Shah (UCLA)
+HF-002,68,F,African American,34.8,Anthem PPO,Dr. S. Martinez,English,2025-06-20,Dr. M. Goldstein (UCLA)
+HF-003,81,M,White / Non-Hispanic,24.5,Medicare,Dr. R. Thompson,English,2025-07-08,Dr. A. Shah (UCLA)
+HF-004,59,F,Hispanic/Latina,28.0,Blue Cross HMO,Dr. L. Fernandez,Spanish,2025-08-01,Self-referred (ED presentation)
+HF-005,77,M,Asian (Japanese American),22.6,Medicare Advantage,Dr. K. Yamada,English,2025-08-15,Dr. M. Goldstein (UCLA)
+HF-006,52,M,Black,29.4,Medi-Cal,Dr. J. Washington,English,2025-09-01,Transfer from MLK Community (Dr. Owens)
+HF-007,85,F,Caucasian,26.8,Medicare + Medigap,Dr. P. Nguyen,English,2025-09-18,Dr. A. Shah (UCLA)
+HF-008,63,M,Latino,30.1,Kaiser -> UCLA (self-pay transition),Dr. M. Reyes,Spanish,2025-10-05,Outside (Kaiser Panorama City - Dr. H. Park)
+HF-009,71,F,White,27.5,United Healthcare,Dr. S. Martinez,English,2025-11-01,Dr. M. Goldstein (UCLA)
+HF-010,46,M,African American,26.0,Medi-Cal,Dr. J. Washington,English,2025-11-15,Transfer from Cedars ED (Dr. Sato)

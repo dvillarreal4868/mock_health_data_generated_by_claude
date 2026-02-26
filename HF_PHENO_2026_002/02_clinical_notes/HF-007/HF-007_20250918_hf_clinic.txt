@@ -1,0 +1,7 @@
+HEART FAILURE CLINIC NOTE
+Date: 2025-09-18 | Author: A. Shah, MD
+
+Brief: 85F, HFpEF + severe AS (AVA 0.7cm2). NYHA III. TAVR evaluation in progress. Frailty assessment: 5m gait speed 0.6 m/s. STS risk 5.8%.
+[Full note content abbreviated for synthetic dataset]
+
+See structured exports for complete data.

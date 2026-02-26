@@ -1,0 +1,45 @@
+HEART FAILURE CLINIC - TRANSFER OF CARE
+Date: 10/05/2025 14:45 | Author: A. Shah, MD | Encounter: ENC-660800
+
+63M transferring care from Kaiser Panorama City (Dr. H. Park) to UCLA. Pt reports he changed insurance and is no longer a Kaiser member. Currently in an insurance gap - self-pay today.
+
+HPI: Known HFrEF dx 2023 after MI. EF was 30% at last Kaiser echo (date unknown - pt says 'maybe 6 months ago?'). Has been on 'heart failure medicines' but is vague on details. Brought a wrinkled printout of his Kaiser med list - partially illegible. States he has been 'doing okay' but notices more swelling recently.
+
+PROBLEMS WITH THIS TRANSFER:
+1. NO RECORDS FROM KAISER - pt signed ROI but records not yet received (faxed 09/30)
+2. Medication list UNRELIABLE:
+   - Pt says: 'lisinopril, metoprolol or carvedilol (not sure which), a water pill, and diabetes medicine'
+   - Kaiser printout (partially readable): Lisinopril 10mg, Carvedilol 12.5mg BID, Furosemide 40mg, Metformin 1000mg BID, Glipizide 5mg, Atorvastatin 40mg
+   - ** Is he on an MRA? SGLT2i? He doesn't know. **
+   - Called Kaiser pharmacy: they confirm the above list but cannot confirm if anything else was prescribed by cardiology (separate pharmacy system??)
+
+3. Labs from Kaiser - PT BROUGHT A FOLDED PIECE OF PAPER:
+   'BNP 850' (no date), 'A1c 8.9' (no date), 'creatinine normal' (no value given)
+   - Ordered fresh labs today
+
+4. UDS positive for THC. Pt acknowledges daily marijuana use for 'anxiety and sleep.'
+   Discussion re: cardiac effects of marijuana deferred to next visit.
+
+EXAM:
+VS: BP 118/74 HR 76 SpO2 96% Wt 92.8 kg
+CV: Regular, distant heart sounds, ? soft S3
+Lungs: Clear (surprisingly)
+Ext: 1+ bilateral ankle edema
+
+ECHO TODAY (ECHO-4008):
+- SUBOPTIMAL IMAGES - body habitus limits windows
+- EF ~30% by visual estimate (cannot do reliable Simpson's)
+- Regional WMA: inferior + inferolateral akinesis (consistent with prior MI territory)
+- Recommend contrast echo or cardiac MRI for accurate EF assessment
+
+PLAN:
+1. Continue current meds as best we can determine
+2. ORDER CONTRAST ECHO or CARDIAC MRI
+3. Once we have Kaiser records: full GDMT gap analysis
+4. HbA1c 8.9 - not at goal, but will defer to endo/PCP
+5. Insurance situation - SW consult for Medi-Cal application
+6. RTC 4 weeks with Kaiser records and labs
+
+NOTE: This visit was exceptionally challenging due to lack of outside records. I am essentially starting from scratch with an incomplete history.
+
+E-signed: A. Shah, MD  10/05/2025 16:30

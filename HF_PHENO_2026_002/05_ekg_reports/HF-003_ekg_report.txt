@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-003)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Atrial fibrillation, ventricular rate 110. Low voltage. Q waves V1-V4 (anterior MI). Poor R wave progression.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

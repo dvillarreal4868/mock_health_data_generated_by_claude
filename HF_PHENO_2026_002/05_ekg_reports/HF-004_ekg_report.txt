@@ -1,0 +1,8 @@
+UCLA HEALTH - ELECTROCARDIOGRAPHY
+Patient: [REDACTED] (HF-004)
+Date: Enrollment encounter | Machine: GE MAC 5500
+
+INTERPRETATION: Sinus tachycardia, rate 92. Low voltage. Non-specific ST-T changes. Normal QRS duration.
+
+Read by: Overread pending / Auto-interpreted
+[EKG PDF would be stored separately in MUSE system]

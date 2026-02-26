@@ -1,0 +1,40 @@
+CARDIAC INTENSIVE CARE UNIT - ADMISSION NOTE
+Date: 09/01/2025 05:30 | Author: A. Shah, MD | Encounter: ENC-660600
+
+TRANSFER FROM MLK COMMUNITY HOSPITAL via CCT ambulance
+
+52M transferred from MLK Community with cardiogenic shock, new-onset HFrEF.
+
+TRANSFER SUMMARY (per Dr. Owens, MLK):
+Pt presented to MLK ED 08/31 with acute chest pain, SOB, diaphoresis. Initially evaluated for ACS. ECG showed diffuse ST depression, no STEMI criteria. Trop I peaked at 2.8. Echo: EF 18%, global severe hypokinesis. Cath at MLK: non-obstructive CAD (40% proximal LAD, no other significant lesions). Declined rapidly - hypotensive, started on norepinephrine. Transferred to UCLA for advanced HF/MCS evaluation.
+
+** NOTABLE: Urine tox positive for cocaine and THC at MLK. Pt DENIES cocaine use - 'I haven't used in years, that test must be wrong.' **
+
+ON ARRIVAL TO UCLA CCU:
+VS: BP 72/48 (on NE 0.15 mcg/kg/min) HR 120 RR 30 SpO2 82% on 6L NC T 100.2
+
+EXAM: Diaphoretic, cool extremities, mottled. JVP elevated. S3 gallop. Diffuse crackles. 2+ edema.
+
+LABS AT UCLA: NT-proBNP 28,000. Trop I 2.1 (downtrending from MLK). Lactate 5.1. Cr 1.6. Na 130. AST 180, ALT 95 (shock liver). UDS at UCLA: Positive cocaine, THC (repeat confirms MLK).
+
+PA CATHETER PLACED:
+- RA 18 | PA 58/30 (mean 40) | PCWP 28 | CO 2.8 L/min | CI 1.4 L/min/m2 | SVR 2100
+- Severely reduced CI, elevated filling pressures = cardiogenic shock
+
+MANAGEMENT:
+1. Added milrinone 0.375 mcg/kg/min (inodilator)
+2. Furosemide 80mg IV bolus then gtt 10mg/hr
+3. Weaning norepinephrine as milrinone takes effect
+4. Echo in AM (limited study tonight per body habitus + tachycardia)
+5. ** COCAINE-INDUCED CARDIOMYOPATHY VS IDIOPATHIC NICM **
+   - This is the critical diagnostic question
+   - If cocaine-induced: prognosis better with abstinence
+   - Substance use counseling + social work consult ordered
+   - Will need repeat UDS before discharge + random outpatient testing
+
+ADVANCED THERAPIES:
+- Too early to discuss LVAD/transplant - need 3-6 months on GDMT + substance-free
+- Active substance use is ABSOLUTE CONTRAINDICATION for transplant listing
+- Discussed with patient (when more alert) that cocaine must stop permanently
+
+E-signed: A. Shah, MD  09/01/2025 06:45

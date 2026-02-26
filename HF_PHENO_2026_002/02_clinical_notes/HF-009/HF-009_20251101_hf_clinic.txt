@@ -1,0 +1,7 @@
+HEART FAILURE CLINIC NOTE
+Date: 2025-11-01 | Author: M. Goldstein, MD
+
+Brief: 71F, HFpEF EF 60%, moderate-severe MR from MVP. Worsening DOE. Referred MV surgery eval. Started empagliflozin.
+[Full note content abbreviated for synthetic dataset]
+
+See structured exports for complete data.

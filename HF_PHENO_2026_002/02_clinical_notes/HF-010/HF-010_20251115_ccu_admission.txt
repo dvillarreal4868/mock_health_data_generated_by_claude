@@ -1,0 +1,40 @@
+CCU ADMISSION - CARDIOGENIC SHOCK, NEW DIAGNOSIS NICM
+Date: 11/15/2025 03:00 | Author: A. Shah, MD | Encounter: ENC-661000
+
+46M transferred from Cedars-Sinai ED (Dr. Sato) with cardiogenic shock.
+
+PRESENTATION: Pt presented to Cedars ED earlier tonight with acute SOB, orthopnea, and near-syncope. Found to have EF 15% on bedside echo, cardiogenic shock. Cedars does not have CICU beds available tonight - transferred to UCLA.
+
+PMH (per Cedars records): HTN, depression, 'history of substance use' (details unclear). No prior cardiac dx.
+
+** SUBSTANCE USE: Cedars UDS + for cocaine. Pt initially denied, then admitted to 'using a few times in the last month.' Per his girlfriend (present at bedside): 'He's been using on and off for years. He says he's clean but I find stuff.' Pt also reports heavy EtOH use until 'a few months ago' - now 'in remission' per pt. CAGE score: 3/4. **
+
+ON ARRIVAL:
+VS: BP 78/44 HR 125 RR 32 SpO2 80% on 15L NRB T 99.8
+EXAM: Critically ill. Cold and wet. JVP elevated. S3+S4. Diffuse crackles. Hepatomegaly. Anasarca.
+
+PA CATHETER:
+RA 22 | PA 68/34 (mean 44) | PCWP 32 | CO 2.4 | CI 1.2 | SVR 2400
+--> Severe biventricular failure, CS
+
+ECHO (11/18): EF 15%, severe biventricular dysfunction, LV THROMBUS (apical, 1.8 x 1.2 cm), moderate-severe functional MR + TR.
+
+MANAGEMENT:
+- Milrinone + norepinephrine
+- Heparin drip (LV thrombus)
+- Furosemide gtt
+- Cardiac MRI pending (? myocarditis vs cocaine-induced vs NICM)
+- Genetics consult (young patient, consider familial DCM)
+- Substance use counseling (MANDATORY for any transplant consideration)
+
+ADVANCED HF DISCUSSION (preliminary):
+- 46M with potential life ahead of him - candidate for transplant or LVAD IF:
+  1. Substance-free for minimum 6 months (per UCLA transplant committee policy)
+  2. Demonstrates medication adherence
+  3. Has adequate social support
+  4. Completes cardiac rehab
+- Currently NOT eligible due to active cocaine use
+- Discussed frankly with patient: 'The most important medicine right now is stopping cocaine permanently.'
+- Pt tearful, states he wants to get clean. Addiction medicine consult placed.
+
+E-signed: A. Shah, MD  11/15/2025 05:30

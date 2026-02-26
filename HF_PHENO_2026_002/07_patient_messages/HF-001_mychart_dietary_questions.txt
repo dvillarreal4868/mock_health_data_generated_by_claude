@@ -1,0 +1,25 @@
+MyChart Message - MSG-2025-88102
+
+FROM: [PATIENT HF-001] | DATE: 07/15/2025 8:42 PM
+TO: Dr. Shah Heart Failure Clinic
+SUBJECT: sodium question
+---
+Dr Shah I have a question about the low sodium diet. You said less than 2 grams of sodium a day but I looked at the label on my bread and its 200mg per slice. If I have a sandwich thats already 400mg just from bread? How am I supposed to eat anything? Also my wife makes kimchi and I know thats salty but its supposed to be good for you. Can I still have it?
+
+And the Entresto is making me dizzy when I stand up. Is that normal? I almost fell in the bathroom yesterday.
+
+[PATIENT]
+
+=====================================
+FROM: UCLA Heart Failure Clinic | DATE: 07/17/2025 11:30 AM
+SUBJECT: RE: sodium question
+---
+Dear [PATIENT],
+
+Great questions about sodium! You're right that sodium adds up quickly. Some tips: look for low-sodium bread (<100mg/slice), rinse canned foods, and limit high-sodium condiments. Unfortunately kimchi is very high in sodium (~600mg per serving) and should be limited. I'm referring you to our dietitian Amy Lau who can create a specific meal plan.
+
+Regarding the dizziness with Entresto - this is common early on and often improves. Please check your BP when this happens. If SBP consistently <90 or you have fainting, call us immediately. We may need to adjust the dose.
+
+Best,
+A. Shah, MD
+[Composed by: Jennifer Park, RN; reviewed by Dr. Shah]

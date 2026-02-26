@@ -1,0 +1,37 @@
+patient_id,rx_id,medication_name,class,dose,route,frequency,start_date,status,notes
+HF-001,RX-85001,Sacubitril/Valsartan (Entresto),ARNI,97/103mg,Oral,BID,2025-06-15,Active - uptitrated from 24/26,Target dose reached 08/2025
+HF-001,RX-85002,Carvedilol,Beta-blocker,25mg,Oral,BID,2024-03-01,Active,At target
+HF-001,RX-85003,Spironolactone,MRA,25mg,Oral,QD,2025-06-15,Active,K+ monitoring q3mo
+HF-001,RX-85004,Dapagliflozin (Farxiga),SGLT2i,10mg,Oral,QD,2025-06-15,Active,
+HF-001,RX-85005,Furosemide,Loop diuretic,40mg,Oral,BID,2025-01-01,Active,Increased to 80mg BID during 10/2025 admission
+HF-001,RX-85006,Apixaban,Anticoagulant,5mg,Oral,BID,2024-01-15,Active,For AFib
+HF-002,RX-85010,Empagliflozin (Jardiance),SGLT2i,10mg,Oral,QD,2025-07-01,Active,Only GDMT with HFpEF indication
+HF-002,RX-85011,Furosemide,Loop diuretic,20mg,Oral,QD,2025-06-20,Active,PRN dosing discussed but pt prefers fixed
+HF-002,RX-85012,Metformin,Diabetes,1000mg,Oral,BID,2022-05-01,Active,
+HF-002,RX-85013,Amlodipine,CCB,5mg,Oral,QD,2023-01-15,Active,For HTN
+HF-003,RX-85020,Sacubitril/Valsartan,ARNI,24/26mg,Oral,BID,2025-07-22,Active - NOT at target,Uptitration limited by hypotension (SBP 90s)
+HF-003,RX-85021,Metoprolol succinate,Beta-blocker,12.5mg,Oral,QD,2025-07-22,Active - subtherapeutic,"Cannot tolerate higher dose (HR 50s, symptomatic)"
+HF-003,RX-85022,Eplerenone,MRA,25mg,Oral,QD,2025-07-22,Active,Switched from spironolactone (gynecomastia)
+HF-003,RX-85023,Dapagliflozin,SGLT2i,10mg,Oral,QD,2025-07-22,Active,
+HF-003,RX-85024,Bumetanide,Loop diuretic,2mg,Oral,BID,2025-07-08,Active,Switched from furosemide (poor absorption)
+HF-003,RX-85025,Hydralazine/Isosorbide dinitrate,Vasodilator,37.5/20mg,Oral,TID,2025-08-01,Active,Added for refractory HF; could not tolerate ARNI target dose
+HF-004,RX-85030,Lisinopril,ACEi,5mg,Oral,QD,2025-08-05,Active - uptitrating,Goal 20mg; started low d/t borderline BP
+HF-004,RX-85031,Metoprolol succinate,Beta-blocker,25mg,Oral,QD,2025-08-05,Active,
+HF-004,RX-85032,Levothyroxine,Thyroid,88mcg,Oral,QD,2025-08-10,Active,New dx hypothyroidism - possible thyroid cardiomyopathy
+HF-006,RX-85050,Sacubitril/Valsartan,ARNI,24/26mg,Oral,BID,2025-09-15,Active,Initiated post-ICU
+HF-006,RX-85051,Carvedilol,Beta-blocker,3.125mg,Oral,BID,2025-09-20,Active - low dose,Uptitration limited by cardiogenic shock recovery
+HF-006,RX-85052,Spironolactone,MRA,12.5mg,Oral,QD,2025-09-20,Active,
+HF-006,RX-85053,Dapagliflozin,SGLT2i,10mg,Oral,QD,2025-09-20,Active,
+HF-006,RX-85054,Furosemide,Loop diuretic,80mg,Oral,BID,2025-09-01,Active,High dose; significant volume overload on admission
+HF-007,RX-85060,Furosemide,Loop diuretic,40mg,Oral,QD,2024-06-01,Active,
+HF-008,RX-85070,Lisinopril,ACEi,10mg,Oral,QD,2023-06-01,Active,Transferred from Kaiser - dose unknown x 2 visits; finally confirmed
+HF-008,RX-85071,Carvedilol,Beta-blocker,12.5mg,Oral,BID,2023-06-01,Active,Suboptimal dosing
+HF-008,RX-85072,Furosemide,Loop diuretic,40mg,Oral,QD,2024-01-01,Active,
+HF-009,RX-85080,Empagliflozin,SGLT2i,10mg,Oral,QD,2025-11-10,Active,
+HF-009,RX-85081,Furosemide,Loop diuretic,20mg,Oral,QD PRN,2025-11-01,Active,Flex dosing: takes extra 20mg if weight up >2 lbs
+HF-010,RX-85090,Sacubitril/Valsartan,ARNI,24/26mg,Oral,BID,2025-12-01,Active,
+HF-010,RX-85091,Carvedilol,Beta-blocker,3.125mg,Oral,BID,2025-12-01,Active,
+HF-010,RX-85092,Spironolactone,MRA,25mg,Oral,QD,2025-12-01,Active,
+HF-010,RX-85093,Dapagliflozin,SGLT2i,10mg,Oral,QD,2025-12-01,Active,
+HF-010,RX-85094,Milrinone,Inotrope,0.375 mcg/kg/min,IV continuous,Continuous,2025-11-15,Discontinued 11/28,Bridge during cardiogenic shock
+HF-010,RX-85095,Furosemide,Loop diuretic,80mg IV then 60mg PO BID,IV then Oral,BID,2025-11-15,Active,
